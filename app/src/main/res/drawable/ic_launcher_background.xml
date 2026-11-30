@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Brand-blue glass gradient background for the adaptive icon. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="315"
+        android:startColor="#2E8BD6"
+        android:centerColor="#1D6FB8"
+        android:endColor="#0F4C81" />
+</shape>

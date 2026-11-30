@@ -1,0 +1,13 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/.gradle-user-home/
+keystore.properties
+signing/ci-secrets-for-github.txt
+signing/*.keystore
+*.idsig
+build-*.log
